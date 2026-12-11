@@ -1,0 +1,23 @@
+{
+  "lead_id": "L001",
+  "original_data": {
+    "full_name": "Sarah Johnson",
+    "email": "sarah.johnson@techstartup.com",
+    "company": "TechStartup Inc.",
+    "industry": "Software",
+    "company_size": "15-50 employees",
+    "lead_requirements": "Looking for AI-powered lead qualification automation"
+  },
+  "qualification_score": 85,
+  "lead_category": "Hot",
+  "analysis": "TechStartup Inc. shows strong potential for AI-powered lead qualification with automated scoring and routing capabilities. Target decision-maker identified. Engineering team pain points align with automation solution.",
+  "key_factors": [
+    "Clear need for automation",
+    "Appropriate company size for solution",
+    "Specific pain points identified",
+    "Budget awareness implied"
+  ],
+  "recommended_action": "Immediate sales outreach recommended",
+  "ai_model": "gemini-1.5-flash",
+  "analysis_timestamp": "2024-01-15T10:30:00Z"
+}
